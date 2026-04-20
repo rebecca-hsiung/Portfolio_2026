@@ -15,18 +15,18 @@ Three-page portfolio site for Rebecca Hsiung (rh), a product designer based in T
 
 ### Typography (2-font system via Google Fonts)
 - **Display/Headings:** Instrument Serif (italic for logo)
-- **Body/Labels/Everything else:** DM Sans (weights: 300, 400, 500)
-- Import: `Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500`
+- **Body/Labels/Everything else:** Instrument Sans (weights: Regular, Medium, Bold)
+- Import: `Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;700`
 
 ### Color Palette — "Clay on Bone"
 | Token | Value | Usage |
 |-------|-------|-------|
-| `--bg` | `#fbfaf8` | Page background (warm near-white "Bone") |
+| `--bg` | `#f4f2ef` | Page background (warm near-white "Bone") |
 | `--img-bg` | `#f0eeeb` | Image/surface backgrounds |
 | `--text` | `#19191c` | Primary text |
 | `--text-2` | `#62656e` | Secondary text |
-| `--text-3` | `#969aa3` | Muted/tertiary text |
-| `--accent` | `#a85a3a` | Terracotta accent |
+| `--text-3` | `#686c75` | Muted/tertiary text |
+| `--accent` | `#BB342F` | Red accent |
 
 ### Section Headings
 - `15px`, font-weight 500, uppercase, `letter-spacing: 1.5px`, muted gray (`--text-3`)
